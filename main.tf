@@ -1,7 +1,7 @@
 resource "terraform_data" "module_version" {
   input = {
     module  = "network"
-    version = "1.0.2"
+    version = "1.0.3"
     change  = "New manager"
   }
 }
